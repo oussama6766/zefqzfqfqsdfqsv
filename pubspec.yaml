@@ -1,0 +1,66 @@
+name: nasheed_alarm_app
+description: Islamic Alarm and Adhkar Reminder App - تطبيق منبه الأناشيد والأذكار
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  
+  # Dependency Injection
+  get_it: ^7.6.7
+  
+  # Network
+  dio: ^5.4.1
+  connectivity_plus: ^5.0.2
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  
+  # Audio
+  just_audio: ^0.9.37
+  audio_service: ^0.18.13
+  
+  # Notifications & Alarms
+  flutter_local_notifications: ^17.0.0
+  android_alarm_manager_plus: ^4.0.3
+  workmanager: ^0.5.2
+  
+  # UI
+  flutter_svg: ^2.0.10
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  
+  # Utils
+  intl: any
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.0
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/icons/
